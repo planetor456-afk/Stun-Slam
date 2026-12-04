@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stun_slam",
+  "version": "\${version}",
+  "name": "Stun Slam",
+  "description": "A local-only test harness for simulated item-sequence experiments.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.planetor.stunslam.StunSlamClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
