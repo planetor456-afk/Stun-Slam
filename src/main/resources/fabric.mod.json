@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "stun_slam",
-  "version": "\${version}",
+  "version": "${version}",
   "name": "Stun Slam",
   "description": "A local-only test harness for simulated item-sequence experiments.",
   "environment": "client",
